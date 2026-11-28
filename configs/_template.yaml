@@ -1,0 +1,47 @@
+# Template Konfigurasi Eksperimen — PROVISIONAL
+
+# Status: [PERLU DIKONFIRMASI DOSEN] — bukan konfigurasi final.
+# Salin file ini ke configs/<strategi>/<experiment_id>.yaml lalu isi placeholder.
+
+experiment:
+  id: "[BELUM DIISI]"
+  date: "[BELUM DIISI]"
+  strategy: "[BELUM DIISI]"  # supervised | few_shot | semi_supervised
+  notes: "[BELUM DIISI]"
+
+reproducibility:
+  seed: 0                     # [BELUM DIISI]
+  dataset_name: "[BELUM DIISI]"
+  dataset_version: "[BELUM DIISI]"
+  dataset_hash: "[BELUM DIISI]"
+  split_manifest: "[BELUM DIISI]"
+  model_name_or_path: "[PERLU DIVERIFIKASI]"
+  model_revision: "[BELUM DIISI]"
+  library_versions: "[BELUM DIISI]"
+  hardware: "[BELUM DIISI]"  # CPU/GPU
+
+data:
+  data_proportion: 0.05       # contoh; [PERLU DIKONFIRMASI DOSEN]
+  sampling_method: "[BELUM DIISI]"
+  unlabeled_source: "[BELUM DIISI]"  # untuk semi_supervised
+  preprocessing_version: "[BELUM DIISI]"
+
+model:
+  hyperparameters:            # [BELUM DIISI]
+    learning_rate: 0.0
+    batch_size: 0
+    epochs: 0
+    max_length: 0
+  checkpoint_dir: "[BELUM DIISI]"
+
+evaluation:
+  protocol: "[BELUM DIISI]"
+  primary_metric: "macro_f1"  # [PERLU DIKONFIRMASI DOSEN]
+  secondary_metrics: "[BELUM DIISI]"
+  seed_variation: "[BELUM DIISI]"
+  significance_test: "[BELUM DIISI]"
+
+output:
+  log_dir: "[BELUM DIISI]"
+  metrics_dir: "[BELUM DIISI]"
+  figure_dir: "[BELUM DIISI]"

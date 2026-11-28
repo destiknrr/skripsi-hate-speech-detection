@@ -1,0 +1,29 @@
+# Placeholder dependencies for the Indonesian hate speech detection study.
+# Status: PROVISIONAL - pin versions only after methodology is confirmed.
+# Do not install blindly; add packages as experiments require them.
+
+# Core
+# python>=3.10
+
+# Data handling
+# pandas
+# numpy
+
+# Modeling (decision pending)
+# torch
+# transformers
+# sentence-transformers
+# setfit
+# scikit-learn
+
+# Experiment tracking and configuration
+# pyyaml
+# tqdm
+
+# Notebook
+# jupyter
+# notebook
+
+# Evaluation and visualization
+# matplotlib
+# seaborn

@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Secrets and environment variables
+.env
+.env.*
+*.env
+secrets.*
+credentials.*
+*.pem
+*.key
+
+# Large datasets and generated data (scoped to dataset directory)
+05_dataset/**/*.csv
+05_dataset/**/*.tsv
+05_dataset/**/*.jsonl
+05_dataset/**/*.json
+05_dataset/**/*.parquet
+05_dataset/**/*.feather
+05_dataset/**/*.arrow
+05_dataset/**/*.txt
+05_dataset/**/*.xlsx
+05_dataset/**/*.zip
+05_dataset/**/*.tar
+05_dataset/**/*.gz
+05_dataset/**/*.7z
+05_dataset/**/*.db
+05_dataset/**/*.sqlite
+05_dataset/**/*.sqlite3
+05_dataset/**/*.pt
+05_dataset/**/*.bin
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.onnx
+checkpoints/
+checkpoint-*/
+models--*/
+outputs/
+
+# Caches
+.cache/
+huggingface_cache/
+.huggingface/
+transformers_cache/
+
+# Logs, monitoring, and TensorBoard
+*.log
+**/logs/*.json
+**/logs/*.txt
+lightning_logs/
+tensorboard/
+wandb/
+mlruns/
+
+# Temporary / OS / IDE
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.code-workspace
+
+# Exceptions: keep small, intentional configuration/data documentation
+!requirements.txt
+!environment.yml
+!**/experiment_summary/*.md
+!**/metrics/*.md
+!**/tables/*.md
+!**/logs/.gitkeep

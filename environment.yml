@@ -1,0 +1,17 @@
+name: hate-speech-detection
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10  # [PROVISIONAL]
+  - pip
+  # - pandas
+  # - numpy
+  # - scikit-learn
+  # - jupyter
+  # - pyyaml
+  # - pip:
+  #     - torch
+  #     - transformers
+  #     - sentence-transformers
+  #     - setfit
