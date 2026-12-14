@@ -51,6 +51,11 @@ credentials.*
 05_dataset/**/*.sqlite3
 05_dataset/**/*.pt
 05_dataset/**/*.bin
+05_dataset/**/*.xls
+05_dataset/**/*.rar
+05_dataset/**/*.pkl
+05_dataset/**/*.npy
+05_dataset/**/*.npz
 
 # Model weights and checkpoints
 *.pt
