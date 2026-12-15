@@ -85,6 +85,11 @@ tensorboard/
 wandb/
 mlruns/
 
+# Academic Docs build artifacts & local identity exports
+08_output/diagram/.build/
+08_output/docx/*.docx
+08_output/pdf/*.pdf
+
 # Temporary / OS / IDE
 tmp/
 temp/
